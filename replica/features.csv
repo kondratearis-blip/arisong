@@ -1,0 +1,29 @@
+feature,area,priority,original,clone,notes
+Главная с подборками трендов,home,must,yes,yes,
+Один клик — трек играет,player,must,yes,yes,
+Нижний плеер: пауза перемотка громкость,player,must,yes,yes,
+Автопереход к следующему треку,player,must,yes,yes,
+Поиск треков артистов плейлистов,search,must,yes,yes,
+Плитки жанров в пустом поиске,search,must,yes,yes,
+Лайк и Любимые треки,library,must,yes,yes,
+Свои плейлисты: создать переименовать удалить,library,must,yes,yes,
+Добавить трек в свой плейлист,library,must,yes,yes,
+Страница артиста,artist,must,yes,yes,
+Страница плейлиста или альбома,playlist,must,yes,yes,
+Адаптив и нижнее меню на телефоне,layout,must,yes,yes,
+Сохранение медиатеки между визитами,library,must,yes,yes,
+Очередь: играть следующим добавить убрать,queue,should,yes,yes,
+Перемешать и повтор,player,should,yes,yes,
+Полноэкранный плеер на телефоне,player,should,yes,yes,
+Управление с экрана блокировки,player,should,yes,yes,
+Горячие клавиши,player,should,yes,yes,
+Недавно прослушанное,library,should,yes,yes,
+Прямые ссылки на страницы,sharing,should,yes,yes,
+Скелетоны при загрузке,layout,could,yes,yes,
+Цвет шапки по обложке,layout,could,yes,partial,оттенок по id вместо обложки (CORS картинок)
+Каталог лицензионной музыки,catalog,could,yes,partial,хиты через официальный плеер YouTube; Audius для независимых
+Аккаунты и синхронизация между устройствами,account,could,yes,skip,v1 без сервера; медиатека в браузере
+Подкасты и аудиокниги,catalog,could,yes,skip,вне охвата
+Тексты песен,player,could,yes,skip,лицензируемый контент
+Офлайн-загрузка,player,could,yes,skip,функция Premium и лицензии
+Друзья и их активность,social,could,yes,skip,нужна сеть пользователей

@@ -1,0 +1,5 @@
+{
+  "avoid": ["Spotify"],
+  "domains": ["spotify.com", "scdn.co", "spotifycdn.com"],
+  "colors": ["#1DB954", "#1ED760", "#191414"]
+}
